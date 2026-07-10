@@ -1,0 +1,12 @@
+C:\Users\akuac\Source\repos\Jua-Courses\SchoolAttendance\Core\Domain\bin\Debug\net10.0\Domain.deps.json
+C:\Users\akuac\Source\repos\Jua-Courses\SchoolAttendance\Core\Domain\bin\Debug\net10.0\Domain.dll
+C:\Users\akuac\Source\repos\Jua-Courses\SchoolAttendance\Core\Domain\bin\Debug\net10.0\Domain.pdb
+C:\Users\akuac\Source\repos\Jua-Courses\SchoolAttendance\Core\Domain\obj\Debug\net10.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\akuac\Source\repos\Jua-Courses\SchoolAttendance\Core\Domain\obj\Debug\net10.0\Domain.AssemblyInfoInputs.cache
+C:\Users\akuac\Source\repos\Jua-Courses\SchoolAttendance\Core\Domain\obj\Debug\net10.0\Domain.AssemblyInfo.cs
+C:\Users\akuac\Source\repos\Jua-Courses\SchoolAttendance\Core\Domain\obj\Debug\net10.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\akuac\Source\repos\Jua-Courses\SchoolAttendance\Core\Domain\obj\Debug\net10.0\Domain.sourcelink.json
+C:\Users\akuac\Source\repos\Jua-Courses\SchoolAttendance\Core\Domain\obj\Debug\net10.0\Domain.dll
+C:\Users\akuac\Source\repos\Jua-Courses\SchoolAttendance\Core\Domain\obj\Debug\net10.0\refint\Domain.dll
+C:\Users\akuac\Source\repos\Jua-Courses\SchoolAttendance\Core\Domain\obj\Debug\net10.0\Domain.pdb
+C:\Users\akuac\Source\repos\Jua-Courses\SchoolAttendance\Core\Domain\obj\Debug\net10.0\ref\Domain.dll

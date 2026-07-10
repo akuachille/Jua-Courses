@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "lyFT2v0PzbM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\akuac\\Source\\repos\\Jua-Courses\\SchoolManagementSystem\\SchoolManagementSystem.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\akuac\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.9\\microsoft.aspnetcore.app.internal.assets.10.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
